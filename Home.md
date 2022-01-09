@@ -1,7 +1,7 @@
 # Welcome to the Magnum-Opus-Hub---Virtual-Museum wiki!
 
 ### Team Members:
-* Aelenei Bogdan - Fullstack Developer
+* Aelenei Bogdan - Frontend Developer
 * Balan Mihai - UI&UX Designer and Project Manager
 * Catana Stefan - Devops Developer
 * Nichita Catalin - Backend Developer
